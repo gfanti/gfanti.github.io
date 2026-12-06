@@ -5,9 +5,26 @@ permalink: /publications/
 author_profile: false
 ---
 ### 2026
+
+
+* <b>Sample-Efficient In-Context Adaptation via Sleep</b>
+<br>S. Lee, Z. Enyan, M. Xu, H. Tang, Z. Lin, W. Xu, C. Quirk, J. Gao, G. Fanti, X. Liu
+<br> <a href="https://arxiv.org/abs/2611.32802">[arXiv]</a>
+<br>
+
 * <b>Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference</b>
 <br>S. Lee, S. McLeish, T. Goldstein, G. Fanti
 <br> <a href="https://arxiv.org/abs/2605.26099">[NeurIPS 2026]</a>
+<br>
+
+* <b>Should We Combine Our Data? Algorithms and Limits for Privately Assessing Data Sharing</b>
+<br>M. Haghifam, K. K. Patel, A. Blum, G. Fanti, J. Ziani
+<br> <a href="https://arxiv.org/abs/2611.03599">[arXiv]</a>
+<br>
+
+* <b>Holding Agents Accountable with Verifiable Agent Insurance</b>
+<br>C. Hua, T. Tsuchiya, N. Christin, G. Fanti
+<br> <a href="https://arxiv.org/abs/2610.18230">[arXiv]</a>
 <br>
 
 * <b>Value-Based Pre-Training with Downstream Feedback</b>
